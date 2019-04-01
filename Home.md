@@ -1,5 +1,12 @@
 Welcome to the grid wiki!
 
+Vertical Rythm: https://matejlatin.github.io/Gutenberg/
+http://typeplate.com/
+https://alistapart.com/article/more-meaningful-typography
+https://www.modularscale.com
+
+
+
 To read:
 * https://www.smashingmagazine.com/2015/12/introduction-to-postcss/
 * https://webdesign.tutsplus.com/tutorials/postcss-quickstart-guide-gulp-setup--cms-24543
